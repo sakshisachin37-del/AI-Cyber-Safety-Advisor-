@@ -1,0 +1,44 @@
+application link:
+https://mgx-qr1bmlpsrck.mgx.world
+description:
+
+1. Project Title
+AI-Based Cyber Safety Advisor
+
+2. Problem Statement
+With the rapid growth of online communication, users frequently encounter phishing emails, fake job postings, fraud messages, and scam links. Many individuals — especially students, job seekers, and less tech-savvy users — struggle to identify these threats. Cybercriminals are becoming more advanced, making it difficult for traditional spam filters to detect new or sophisticated scam techniques.
+As a result:
+Users unknowingly share personal data
+Students fall victim to fake job opportunities
+People lose money to online fraud
+Malware and ransomware attacks increase
+Trust in digital platforms weakens
+Existing spam filters are not smart enough to recognize:
+Newly emerging scam patterns
+Sophisticated phishing attempts
+Fake job offers with legitimate-looking templates
+Social engineering tricks
+Therefore, a modern, intelligent, AI-powered cyber safety system is needed to detect harmful messages in real-time and guide users before they fall victim.
+
+3. Objectives of the System
+Primary Objectives
+Detect phishing emails, fake job posts, fraud messages, and scam links using AI
+Protect users by giving early warnings and safety advice
+Automate the identification of online threats using machine learning
+Secondary Objectives
+Increase awareness about cyber hygiene
+Reduce financial and data-loss incidents
+Provide a friendly, user-centric interface even for non-technical users
+Assist students in safely navigating online job portals
+
+4. Proposed System: AI Cyber-Safety Advisor
+The AI Cyber-Safety Advisor is an AI-powered system that analyzes messages, emails, job posts, and URLs to determine whether they are legitimate or malicious. It uses Natural Language Processing (NLP) and machine learning classification models trained on phishing, scam, and spam datasets.
+The system acts as a virtual cyber-safety assistant, helping users detect threats before interacting with harmful content.
+
+AI Part:
+NLP classification model trained on phishing datasets.
+
+Tech: Python, Scikit-learn, Streamlit.
+
+Real-world Use:
+Protects users from online scams — especially relevant for students job-hunting online.
